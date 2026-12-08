@@ -1,7 +1,7 @@
 url: https://api.teamvegan.at/ping
-status: down
-code: 502
-responseTime: 156
-lastUpdated: 2026-12-08T07:06:49.412Z
+status: up
+code: 200
+responseTime: 659
+lastUpdated: 2026-12-08T07:57:55.599Z
 startTime: 2020-12-13T05:22:59.000Z
 generator: Upptime <https://github.com/upptime/upptime>
