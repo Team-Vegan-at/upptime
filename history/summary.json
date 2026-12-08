@@ -5,16 +5,16 @@
     "icon": "https://icons.duckduckgo.com/ip3/www.teamvegan.at.ico",
     "slug": "team-vegan-at-web",
     "status": "up",
-    "uptime": "83.14%",
+    "uptime": "83.15%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
-    "uptimeYear": "58.90%",
+    "uptimeYear": "59.19%",
     "time": 1004,
-    "timeDay": 2051,
+    "timeDay": 0,
     "timeWeek": 2654,
-    "timeMonth": 2568,
-    "timeYear": 1268,
+    "timeMonth": 2412,
+    "timeYear": 1271,
     "dailyMinutesDown": {
       "2026-05-06": 343,
       "2026-05-05": 1440,
@@ -164,8 +164,7 @@
       "2025-12-12": 1440,
       "2025-12-11": 1440,
       "2025-12-10": 1440,
-      "2025-12-09": 1440,
-      "2025-12-08": 1440
+      "2025-12-09": 1440
     }
   },
   {
@@ -173,17 +172,17 @@
     "url": "https://api.teamvegan.at/ping",
     "icon": "https://icons.duckduckgo.com/ip3/api.teamvegan.at.ico",
     "slug": "team-vegan-at-api",
-    "status": "up",
+    "status": "down",
     "uptime": "86.00%",
-    "uptimeDay": "100.00%",
+    "uptimeDay": "99.98%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
-    "uptimeYear": "58.87%",
-    "time": 934,
-    "timeDay": 624,
-    "timeWeek": 733,
-    "timeMonth": 2609,
-    "timeYear": 1094,
+    "uptimeYear": "59.17%",
+    "time": 933,
+    "timeDay": 156,
+    "timeWeek": 661,
+    "timeMonth": 2584,
+    "timeYear": 1093,
     "dailyMinutesDown": {
       "2026-05-06": 343,
       "2026-05-05": 1440,
@@ -334,8 +333,8 @@
       "2025-12-11": 1440,
       "2025-12-10": 1440,
       "2025-12-09": 1440,
-      "2025-12-08": 1440,
-      "2026-08-26": 124
+      "2026-08-26": 124,
+      "2026-12-08": 0
     }
   },
   {
@@ -344,16 +343,16 @@
     "icon": "https://icons.duckduckgo.com/ip3/mitgliedschaft.teamvegan.at.ico",
     "slug": "team-vegan-at-membership-portal",
     "status": "up",
-    "uptime": "83.24%",
+    "uptime": "83.25%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
-    "uptimeYear": "58.87%",
+    "uptimeYear": "59.17%",
     "time": 812,
-    "timeDay": 523,
+    "timeDay": 0,
     "timeWeek": 807,
-    "timeMonth": 1987,
-    "timeYear": 1001,
+    "timeMonth": 2029,
+    "timeYear": 1003,
     "dailyMinutesDown": {
       "2026-05-06": 343,
       "2026-05-05": 1440,
@@ -504,7 +503,6 @@
       "2025-12-11": 1440,
       "2025-12-10": 1440,
       "2025-12-09": 1440,
-      "2025-12-08": 1440,
       "2026-08-26": 124
     }
   },
@@ -518,11 +516,11 @@
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
-    "uptimeYear": "58.82%",
+    "uptimeYear": "59.12%",
     "time": 403,
-    "timeDay": 577,
+    "timeDay": 0,
     "timeWeek": 829,
-    "timeMonth": 820,
+    "timeMonth": 793,
     "timeYear": 476,
     "dailyMinutesDown": {
       "2026-05-06": 343,
@@ -674,7 +672,6 @@
       "2025-12-11": 1440,
       "2025-12-10": 1440,
       "2025-12-09": 1440,
-      "2025-12-08": 1440,
       "2026-06-29": 207,
       "2026-08-26": 184
     }
@@ -685,16 +682,16 @@
     "icon": "https://icons.duckduckgo.com/ip3/cloud.teamvegan.at.ico",
     "slug": "team-vegan-at-cloud",
     "status": "up",
-    "uptime": "82.86%",
+    "uptime": "82.87%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
-    "uptimeYear": "58.90%",
+    "uptimeYear": "59.19%",
     "time": 687,
-    "timeDay": 1206,
+    "timeDay": 0,
     "timeWeek": 1927,
-    "timeMonth": 1721,
-    "timeYear": 854,
+    "timeMonth": 1704,
+    "timeYear": 857,
     "dailyMinutesDown": {
       "2026-05-06": 343,
       "2026-05-05": 1440,
@@ -844,8 +841,7 @@
       "2025-12-12": 1440,
       "2025-12-11": 1440,
       "2025-12-10": 1440,
-      "2025-12-09": 1440,
-      "2025-12-08": 1440
+      "2025-12-09": 1440
     }
   }
 ]
